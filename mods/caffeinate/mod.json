@@ -1,0 +1,11 @@
+{
+  "name": "Caffeinate",
+  "description": "Keep system and display awake while agents are working or blocked",
+  "place": "none",
+  "palette": [
+    { "name": "Caffeinate: Cycle mode (Auto / Always On / Off)", "command": "caffeinate.cycle" },
+    { "name": "Caffeinate: Auto (wake on active agents)", "command": "caffeinate.auto" },
+    { "name": "Caffeinate: Always On", "command": "caffeinate.on" },
+    { "name": "Caffeinate: Off", "command": "caffeinate.off" }
+  ]
+}
